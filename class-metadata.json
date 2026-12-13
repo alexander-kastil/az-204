@@ -1,0 +1,308 @@
+{
+  "schema": "class/1",
+  "type": "it-training",
+  "slug": "az-204",
+  "course": {
+    "title": "AZ-204: Developing solutions for Microsoft Azure",
+    "description": "readme.md",
+    "language": "en"
+  },
+  "modules": [
+    {
+      "number": 1,
+      "id": "01-appservices",
+      "title": "App Services",
+      "knowledge": "demos/01-appservices/readme.md",
+      "demos": [
+        {
+          "title": "Create App Service & Publish .NET Core Api using Portal & CLI",
+          "guide": "demos/01-appservices/demo-01/readme.md"
+        },
+        {
+          "title": "Deploy Static HTML App using Git",
+          "guide": "demos/01-appservices/demo-02/readme.md"
+        },
+        {
+          "title": "AppSettings",
+          "guide": "demos/01-appservices/demo-03/readme.md"
+        },
+        {
+          "title": "Easy Authentication",
+          "guide": "demos/01-appservices/demo-04/readme.md"
+        },
+        {
+          "title": "Deployment Slots",
+          "guide": "demos/01-appservices/demo-05/readme.md"
+        },
+        {
+          "title": "Azure Static Web Apps",
+          "guide": "demos/01-appservices/demo-06/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "02-blob-storage",
+      "title": "Develop solutions that use Microsoft Azure Storage",
+      "knowledge": "demos/02-blob-storage/readme.md",
+      "demos": [
+        {
+          "title": "Provision and use Blob Storage",
+          "guide": "demos/02-blob-storage/demo-01/readme.md"
+        },
+        {
+          "title": "Use Shared Access Signature",
+          "guide": "demos/02-blob-storage/demo-02/readme.md"
+        },
+        {
+          "title": "Use files shares provided by the core Azure Storage platform",
+          "guide": "demos/02-blob-storage/demo-03/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "03-cosmos-db",
+      "title": "CosmosDB",
+      "knowledge": "demos/03-cosmos-db/readme.md",
+      "demos": [
+        {
+          "title": "Getting Started with Cosmos DB",
+          "guide": "demos/03-cosmos-db/demo-01/readme.md"
+        },
+        {
+          "title": "Using Cosmos DB and .NET Core",
+          "guide": "demos/03-cosmos-db/demo-02/readme.md"
+        },
+        {
+          "title": "Order Service",
+          "guide": "demos/03-cosmos-db/demo-03/readme.md"
+        },
+        {
+          "title": "Cosmos DB Change Feed",
+          "guide": "demos/03-cosmos-db/demo-04/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "04-function-apps",
+      "title": "Function Apps",
+      "knowledge": "demos/04-function-apps/readme.md",
+      "demos": [
+        {
+          "title": "Azure Function Local Development using Azure Function Core Tools",
+          "guide": "demos/04-function-apps/demo-01/readme.md"
+        },
+        {
+          "title": "Introduction to Bindings using Blob Storage",
+          "guide": "demos/04-function-apps/demo-02/readme.md"
+        },
+        {
+          "title": "Node based Functions",
+          "guide": "demos/04-function-apps/demo-03/readme.md"
+        },
+        {
+          "title": "Build Serverless OData APIs with Azure Functions",
+          "guide": "demos/04-function-apps/demo-04/readme.md"
+        },
+        {
+          "title": "Azure Functions as Container & Configuration Injection",
+          "guide": "demos/04-function-apps/demo-05/readme.md"
+        },
+        {
+          "title": "Durable Functions",
+          "guide": "demos/04-function-apps/demo-06/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "05-containers",
+      "title": "Containerized Solutions",
+      "knowledge": "demos/05-containers/readme.md",
+      "demos": [
+        {
+          "title": "Docker Basics & Multistage Build",
+          "guide": "demos/05-containers/demo-01/readme.md"
+        },
+        {
+          "title": "Azure Container Registry",
+          "guide": "demos/05-containers/demo-02/readme.md"
+        },
+        {
+          "title": "Azure Container Registry Build Task",
+          "guide": "demos/05-containers/demo-03/readme.md"
+        },
+        {
+          "title": "Web App for Containers",
+          "guide": "demos/05-containers/demo-04/readme.md"
+        },
+        {
+          "title": "Azure Container Instances (ACI)",
+          "guide": "demos/05-containers/demo-05/readme.md"
+        },
+        {
+          "title": "Azure Kubernetes Service",
+          "guide": "demos/05-containers/demo-06/readme.md"
+        },
+        {
+          "title": "Azure Container Apps",
+          "guide": "demos/05-containers/demo-07/readme.md"
+        },
+        {
+          "title": "Environment Setup, Debugging & State Management",
+          "guide": "demos/05-containers/demo-08/readme.md"
+        },
+        {
+          "title": "Run Azure Functions in Azure Container Apps",
+          "guide": "demos/05-containers/demo-09/readme.md"
+        },
+        {
+          "title": "Azure Spring Apps",
+          "guide": "demos/05-containers/demo-10/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "06-identity",
+      "title": "Implement Authentication & Access Control",
+      "knowledge": "demos/06-identity/readme.md",
+      "demos": [
+        {
+          "title": "Implement Role based Access Control",
+          "guide": "demos/06-identity/demo-01/readme.md"
+        },
+        {
+          "title": "Microsoft Identity Getting Started",
+          "guide": "demos/06-identity/demo-02/readme.md"
+        },
+        {
+          "title": "MSAL secured Graph Daemon Service",
+          "guide": "demos/06-identity/demo-03/readme.md"
+        },
+        {
+          "title": "MSAL & Angular using @azure/msal-angular",
+          "guide": "demos/06-identity/demo-04/readme.md"
+        },
+        {
+          "title": "Graph Samples",
+          "guide": "demos/06-identity/demo-05/readme.md"
+        },
+        {
+          "title": "Consume Graph REST API in Azure Function using MSAL",
+          "guide": "demos/06-identity/demo-06/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "07-secure-solutions",
+      "title": "Secure Data Solutions",
+      "knowledge": "demos/07-secure-solutions/readme.md",
+      "demos": [
+        {
+          "title": "Key Vault",
+          "guide": "demos/07-secure-solutions/01-key-vault/readme.md"
+        },
+        {
+          "title": "Managed Identities",
+          "guide": "demos/07-secure-solutions/02-managed-identity/readme.md"
+        },
+        {
+          "title": "App Configuration Service",
+          "guide": "demos/07-secure-solutions/03-app-config/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "08-apim",
+      "title": "API Management",
+      "knowledge": "demos/08-apim/readme.md",
+      "demos": [
+        {
+          "title": "Api Management Deployment & Products",
+          "guide": "demos/08-apim/demo-01/readme.md"
+        },
+        {
+          "title": "XML to JSON Transformation using Policy",
+          "guide": "demos/08-apim/demo-02/readme.md"
+        },
+        {
+          "title": "Sending Mock Responses using Policies",
+          "guide": "demos/08-apim/demo-03/readme.md"
+        },
+        {
+          "title": "Assign MI to Apim Service to access Key Vault (optional)",
+          "guide": "demos/08-apim/demo-04/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "09-event-based-solutions",
+      "title": "Event Based Solutions",
+      "knowledge": "demos/09-event-based-solutions/readme.md",
+      "demos": [
+        {
+          "title": "Event Grid",
+          "guide": "demos/09-event-based-solutions/01-event-grid/readme.md"
+        },
+        {
+          "title": "Event Hubs",
+          "guide": "demos/09-event-based-solutions/01-event-hub/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "10-message-based-solutions",
+      "title": "Message Based Solution",
+      "knowledge": "demos/10-message-based-solutions/readme.md",
+      "demos": [
+        {
+          "title": "Azure Queue storage",
+          "guide": "demos/10-message-based-solutions/01-message-queues/readme.md"
+        },
+        {
+          "title": "Azure Service Bus",
+          "guide": "demos/10-message-based-solutions/02-service-bus/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "11-monitoring",
+      "title": "Monitoring",
+      "knowledge": "demos/11-monitoring/readme.md",
+      "demos": [
+        {
+          "title": "Azure Monitor",
+          "guide": "demos/11-monitoring/01-azure-monitor/readme.md"
+        },
+        {
+          "title": "Logging",
+          "guide": "demos/11-monitoring/02-insights/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "12-caching-content",
+      "title": "Caching",
+      "knowledge": "demos/12-caching-content/readme.md",
+      "demos": [
+        {
+          "title": "Caching",
+          "guide": "demos/12-caching-content/01-redis/readme.md"
+        },
+        {
+          "title": "Static Web Apps",
+          "guide": "demos/12-caching-content/02-static-webapps/readme.md"
+        }
+      ]
+    }
+  ]
+}
